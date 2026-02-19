@@ -1,0 +1,6 @@
+# Config base / producción (sin --reload)
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"

@@ -1,0 +1,7 @@
+# Solo desarrollo: se aplica al hacer "docker compose up" en local
+# En prod no incluyas este archivo o usa: docker compose -f docker-compose.yml up
+services:
+  api:
+    volumes:
+      - .:/app
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
